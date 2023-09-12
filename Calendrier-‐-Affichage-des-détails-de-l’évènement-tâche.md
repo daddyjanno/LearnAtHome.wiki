@@ -1,5 +1,10 @@
 # Calendrier
 
+## Maquette
+
+![Learn@home - Affichage des détails de l’évènement tâche](https://github.com/daddyjanno/LearnAtHome/assets/100160246/839808dd-80cb-498f-985a-725d51944f4a)
+
+
 ### Affichage des détails de l’évènement/tâche
 
 **En tant qu’utilisateur enregistré, je souhaite visualiser mes prochains évènements**
