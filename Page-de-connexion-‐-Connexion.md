@@ -12,9 +12,7 @@
 
 
 **Etant donné** que je me trouve sur la page de connexion.   
-
 **Lorsque** je clique sur le bouton “s'inscrire”.   
-
 **Alors** le formulaire d'inscription apparaît.   
 
 
