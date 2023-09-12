@@ -28,3 +28,8 @@ non-lus attachés à la discussion.
 
 
 ***
+
+## Diagramme d'usage
+
+![Chat - Learn@home](https://github.com/daddyjanno/LearnAtHome/assets/100160246/b9416a11-930c-4b58-8803-2fb0ea3264e2)
+
