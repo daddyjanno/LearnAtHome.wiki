@@ -14,6 +14,10 @@
 
 * [Dashboard - Nombre de messages non-lus](https://github.com/daddyjanno/LearnAtHome/wiki/Dashboard-%E2%80%90-Afficher-le-nombre-de-messages-non%E2%80%90lus)
 
+# Calendrier
+
+* [Calendrier - Affichage du calendrier et des évènements et tâches de l’utilisateur](https://github.com/daddyjanno/LearnAtHome/wiki/Calendrier-%E2%80%90-Affichage-du-calendrier-et-des-%C3%A9v%C3%A8nements-et-t%C3%A2ches-de-l%E2%80%99utilisateur)
+
 # Chat
 
 * [Chat - Affichage de la conversation et du profil de l’interlocuteur](https://github.com/daddyjanno/LearnAtHome/wiki/Chat-%E2%80%90-Affichage-de-la-conversation-et-du-profil-de-l%E2%80%99interlocuteur)
