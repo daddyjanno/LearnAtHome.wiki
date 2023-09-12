@@ -1,5 +1,10 @@
 # Tâches
 
+## Maquette
+
+![Learn@home - Tâches](https://github.com/daddyjanno/LearnAtHome/assets/100160246/1202bf63-39ff-465a-b828-cce195885a98)
+
+
 ## Affichage des tâches utilisateur
 
 **En tant qu’utilisateur enregistré, je souhaite visualiser mes prochaines tâches**
