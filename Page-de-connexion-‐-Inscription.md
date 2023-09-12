@@ -21,14 +21,16 @@
 **Etant donné** que j’ai correctement rempli tous les champs du formulaire.   
 **Lorsque** je clique sur le bouton “Créer le compte”.   
 **Alors** un mail de confirmation est envoyé à l’adresse renseignée et la page
-de connexion apparaît.
+de connexion apparaît.   
 
 
-Etant donné que je ne remplis pas correctement tous les champs du
-formulaire
-Lorsque je clique sur le bouton “Créer le compte”
-Alors je visualise un message d’erreur sur le ou les champs incorrectement
+
+**Etant donné** que je ne remplis pas correctement tous les champs du
+formulaire.   
+**Lorsque** je clique sur le bouton “Créer le compte”.   
+**Alors** je visualise un message d’erreur sur le ou les champs incorrectement
 remplis, et je ne suis pas redirigé.   
+ 
 
 
 ***
