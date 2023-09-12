@@ -35,3 +35,7 @@
 # Tâches
 
 * [Tâches - Affichage des tâches utilisateur](https://github.com/daddyjanno/LearnAtHome/wiki/T%C3%A2ches-%E2%80%90-Affichage-des-t%C3%A2ches-utilisateur)
+
+* [Tâches - Formulaire de création et modification de tâches](https://github.com/daddyjanno/LearnAtHome/wiki/T%C3%A2ches-%E2%80%90-Formulaire-de-cr%C3%A9ation-et-modification-de-t%C3%A2ches)
+
+* [Tâches - Suppression de tâches](https://github.com/daddyjanno/LearnAtHome/wiki/T%C3%A2ches-%E2%80%90-Suppression-de-t%C3%A2che)
