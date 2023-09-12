@@ -20,11 +20,12 @@
 de connexion apparaît.   
 
 
+
 **Etant donné** que je ne remplis pas correctement tous les champs du
-formulaire. 
-**Lorsque** je clique sur le bouton “Créer le compte”. 
+formulaire.   
+**Lorsque** je clique sur le bouton “Créer le compte”.   
 **Alors** je visualise un message d’erreur sur le ou les champs incorrectement
-remplis, et je ne suis pas redirigé.  
+remplis, et je ne suis pas redirigé.   
 
 
 
