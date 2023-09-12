@@ -11,6 +11,7 @@
 **Lorsque** je clique sur le bouton “s'inscrire”. 
 **Alors** le formulaire d'inscription apparaît. 
 
+
 **Etant donné** que j’ai correctement rempli tous les champs du formulaire. 
 **Lorsque** je clique sur le bouton “Créer le compte”. 
 **Alors** un mail de confirmation est envoyé à l’adresse renseignée et la page
