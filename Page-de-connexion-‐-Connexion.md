@@ -1,7 +1,7 @@
 # Page de connexion
 
 
-## S’inscrire
+## Se connecter
 
 
 **En tant que nouvel utilisateur, je souhaite m’inscrire sur le site afin de pouvoir**
