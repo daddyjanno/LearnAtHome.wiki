@@ -8,6 +8,8 @@
 **accéder aux diverses fonctionnalités.**
 
 
+***
+
 
 **Etant donné** que je me trouve sur la page de connexion.   
 
