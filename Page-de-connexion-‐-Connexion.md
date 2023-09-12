@@ -13,23 +13,19 @@
 
 
 **Etant donné** que je me trouve sur la page de connexion.   
-**Lorsque** je clique sur le bouton “s'inscrire”.   
-**Alors** le formulaire d'inscription apparaît.   
+**Lorsque** je renseigne correctement identifiant et mot de passe, et que je
+clique sur “se connecter”.   
+**Alors** je suis redirigé vers mon espace personnel (dashboard).   
 
 
 
-**Etant donné** que j’ai correctement rempli tous les champs du formulaire.   
-**Lorsque** je clique sur le bouton “Créer le compte”.   
-**Alors** un mail de confirmation est envoyé à l’adresse renseignée et la page
-de connexion apparaît.   
+**Etant donné** que je me trouve sur la page de connexion.   
+**Lorsque** je renseigne incorrectement identifiant ou mot de passe et que je
+clique sur “se connecter”.   
+**Alors** je reçois un message d’erreur m’indiquant qu’une erreur est présente
+sur l’identifiant ou le mot de passe, et je ne suis pas redirigé vers le
+dashboard.   
 
-
-
-**Etant donné** que je ne remplis pas correctement tous les champs du
-formulaire.   
-**Lorsque** je clique sur le bouton “Créer le compte”.   
-**Alors** je visualise un message d’erreur sur le ou les champs incorrectement
-remplis, et je ne suis pas redirigé.   
 
 
 
