@@ -26,7 +26,7 @@
 
 * [Chat - Affichage de la conversation et du profil de l’interlocuteur](https://github.com/daddyjanno/LearnAtHome/wiki/Chat-%E2%80%90-Affichage-de-la-conversation-et-du-profil-de-l%E2%80%99interlocuteur)
 
-* [Chat - Affichage de la conversation et du profil de l'interlocuteur](https://github.com/daddyjanno/LearnAtHome/wiki/Chat-%E2%80%90-Affichage-des-discussions-et-des-contacts)
+* [Chat - Affichage des discussions et des contacts](https://github.com/daddyjanno/LearnAtHome/wiki/Chat-%E2%80%90-Affichage-des-discussions-et-des-contacts)
 
 * [Chat - Formulaire de création de contact](https://github.com/daddyjanno/LearnAtHome/wiki/Chat-%E2%80%90-Formulaire-de-cr%C3%A9ation-de-contact)
 
