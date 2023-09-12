@@ -1,5 +1,10 @@
 # Page de connexion
 
+## Maquettes
+
+
+![Learn@home - Inscription](https://github.com/daddyjanno/LearnAtHome/assets/100160246/1bb40b87-787d-48d3-9d7b-4c230a4728c3)
+
 
 ## S’inscrire
 
