@@ -1,5 +1,10 @@
 # Tâches
 
+## Maquette
+
+![Learn@home - Suppression de tâche](https://github.com/daddyjanno/LearnAtHome/assets/100160246/392de96d-96e1-4259-be1c-e59b75432e3e)
+
+
 ## Suppression de tâche
 
 **En tant qu’utilisateur enregistré, je souhaite visualiser mes prochaines tâches**
