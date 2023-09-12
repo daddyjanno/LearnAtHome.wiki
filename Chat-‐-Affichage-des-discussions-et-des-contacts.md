@@ -1,5 +1,10 @@
 # Chat
 
+## Maquette
+
+![Learn@home - Affichage des discussions et des contacts](https://github.com/daddyjanno/LearnAtHome/assets/100160246/79474e5d-c100-4b9f-8ccb-1d02abe29615)
+
+
 ## Affichage des discussions et des contacts
 
 **En tant qu’utilisateur enregistré, je souhaite envoyer et recevoir des messages**
