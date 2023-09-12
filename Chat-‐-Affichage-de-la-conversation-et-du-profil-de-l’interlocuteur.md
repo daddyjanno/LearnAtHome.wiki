@@ -36,7 +36,7 @@ celle de mon interlocuteur s’affiche à côté des messages qu’il a envoyés
 
 **Etant donné** que je me trouve sur la page du chat.   
 **Lorsque** je suis sur une discussion.   
-**Alors** je peux si les messages que j’ai envoyé ont été lus.   
+**Alors** je peux voir si les messages que j’ai envoyé ont été lus.   
 
 
 
