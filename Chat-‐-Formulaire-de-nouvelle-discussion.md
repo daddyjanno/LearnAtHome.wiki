@@ -1,5 +1,10 @@
 # Chat
 
+## Maquette
+
+![Learn@home - Nouvelle discussion](https://github.com/daddyjanno/LearnAtHome/assets/100160246/ed5fe781-c891-4437-be01-ea843a8ed605)
+
+
 ## Formulaire de nouvelle discussion
 
 **En tant qu’utilisateur enregistré, je souhaite envoyer et recevoir des messages**
