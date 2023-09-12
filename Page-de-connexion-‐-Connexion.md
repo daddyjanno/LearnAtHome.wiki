@@ -5,7 +5,7 @@
 
 
 **En tant que nouvel utilisateur, je souhaite m’inscrire sur le site afin de pouvoir**
-**accéder aux diverses fonctionnalités.**. 
+**accéder aux diverses fonctionnalités**. 
 
 
 **Etant donné** que je me trouve sur la page de connexion.   
