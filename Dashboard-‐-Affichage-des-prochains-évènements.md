@@ -7,11 +7,11 @@
 
 ***
 
+
+
 **Etant donné** que je me trouve sur la page du tableau de bord.   
-**Lorsque** des modifications sont intervenues dans le chat, le calendrier ou le
-gestionnaire de tâches.   
-**Alors** je vois une liste de tâches à effectuer, le nombre de messages non-lus
-venant du chat et une liste des évènements à venir.   
+**Lorsque** des modifications sont intervenues dans le calendrier.   
+**Alors** je vois une liste des évènements à venir.    
 
 
 
