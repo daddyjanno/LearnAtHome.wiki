@@ -14,5 +14,5 @@
 
 * [Dashboard - Nombre de messages non-lus](https://github.com/daddyjanno/LearnAtHome/wiki/Dashboard-%E2%80%90-Afficher-le-nombre-de-messages-non%E2%80%90lus)
 
-# Dashboard
+# Chat
 
