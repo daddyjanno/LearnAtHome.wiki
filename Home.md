@@ -20,6 +20,8 @@
 
 * [Calendrier - Formulaire de création et de modification d’évènement](https://github.com/daddyjanno/LearnAtHome/wiki/Calendrier-%E2%80%90-Formulaire-de-cr%C3%A9ation-et-modification-d%E2%80%99%C3%A9v%C3%A8nement)
 
+* [Calendrier - Affichage des détails de l’évènement/tâche](https://github.com/daddyjanno/LearnAtHome/wiki/Calendrier-%E2%80%90-Affichage-des-d%C3%A9tails-de-l%E2%80%99%C3%A9v%C3%A8nement-t%C3%A2che)
+
 # Chat
 
 * [Chat - Affichage de la conversation et du profil de l’interlocuteur](https://github.com/daddyjanno/LearnAtHome/wiki/Chat-%E2%80%90-Affichage-de-la-conversation-et-du-profil-de-l%E2%80%99interlocuteur)
