@@ -8,4 +8,6 @@
 
 # Dashboard
 
-* [Dashboard](https://github.com/daddyjanno/LearnAtHome/wiki/Dashboard-%E2%80%90-Affichage-des-prochains-%C3%A9v%C3%A8nements)
+* [Dashboard - Prochains évènements](https://github.com/daddyjanno/LearnAtHome/wiki/Dashboard-%E2%80%90-Affichage-des-prochains-%C3%A9v%C3%A8nements)
+
+* [Dashboard - Prochaines tâches](https://github.com/daddyjanno/LearnAtHome/wiki/Dashboard-%E2%80%90-Affichage-des-t%C3%A2ches-%C3%A0-venir)
