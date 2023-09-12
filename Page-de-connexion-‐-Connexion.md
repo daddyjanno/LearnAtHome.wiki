@@ -29,7 +29,7 @@ remplis, et je ne suis pas redirigé.
 
 
 
-Diagramme d'usage
+## Diagramme d'usage
 
 ![Connexion - Learn@home](https://github.com/daddyjanno/LearnAtHome/assets/100160246/a8774cba-4ee0-4fcc-ae88-33c1ce614995)
 
