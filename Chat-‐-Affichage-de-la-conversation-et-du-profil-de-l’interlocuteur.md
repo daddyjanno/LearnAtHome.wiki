@@ -1,5 +1,10 @@
 # Chat
 
+## Maquette
+
+![Learn@home - Affichage de la conversation et du profil de l’interlocuteur](https://github.com/daddyjanno/LearnAtHome/assets/100160246/d6961652-51fb-49ab-9690-594e2b5410a4)
+
+
 ## Affichage de la conversation et du profil de l’interlocuteur
 
 **En tant qu’utilisateur enregistré, je souhaite envoyer et recevoir des messages**
