@@ -1,6 +1,6 @@
 # Dashboard
 
-## Dashboard
+## Maquette
 
 ![Learn@home - Dashboard](https://github.com/daddyjanno/LearnAtHome/assets/100160246/35e7e275-c8a9-4c63-aaa7-52dbe34fc993)
 
