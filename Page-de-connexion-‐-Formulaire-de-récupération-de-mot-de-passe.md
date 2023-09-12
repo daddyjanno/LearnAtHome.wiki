@@ -1,5 +1,9 @@
 # Page de connexion
 
+## Maquette
+
+![Learn@home - Reset password](https://github.com/daddyjanno/LearnAtHome/assets/100160246/3b00b97a-96d0-4c65-a2ce-b8e188d9ede0)
+
 
 ## Formulaire de récupération de mot de passe
 
