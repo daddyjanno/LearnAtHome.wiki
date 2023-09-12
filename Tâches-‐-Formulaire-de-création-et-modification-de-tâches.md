@@ -1,5 +1,10 @@
 # Tâches
 
+## Maquette
+
+![Learn@home - Formulaire de création et modification de tâche](https://github.com/daddyjanno/LearnAtHome/assets/100160246/dfe31458-e838-49d2-88e8-fbab3492cfc0)
+
+
 ## Formulaire de création et modification de tâches
 
 **En tant qu’utilisateur enregistré, je souhaite visualiser mes prochaines tâches**
